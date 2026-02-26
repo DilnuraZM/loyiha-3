@@ -5,23 +5,23 @@
     text-align: center;
     color: rgb(0, 0, 0);
     background-color: rgb(155, 155, 155);  
-    text-decoration: dashed;
+    text-decoration: dotted;
 
 }
 .i {
     color: aliceblue;
     background-color: red;
     text-align: left;
-    text-decoration: dotted;
+    text-decoration: groove;
 }
 .l {
     color: chartreuse;
-    background-color: red;
+    background-color: blue;
     text-align: right;
     text-decoration: line-through;
 }
 .n {
-    color: cornflowerblue;
+    color: red;
     background-color: aliceblue;
    text-shadow: none;
    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -31,3 +31,4 @@
 
 
 }
+
